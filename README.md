@@ -1,3 +1,3 @@
 # MaReHe
 
-This is a smal project to explor new ideas.
+This is a small project to explore new ideas.
